@@ -18,13 +18,7 @@ Publicly available data from Roboflow has been used for model training and refin
 
 ## Installation
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/Utkarsh-Shivhare/Freshness_detection.git
-   cd Freshness_Detection
-   ```
-
-2. Set up a virtual environment (optional but recommended):
+1. Set up a virtual environment (optional but recommended):
    - On macOS/Linux:
      ```bash
      python3 -m venv venv
@@ -36,11 +30,11 @@ Publicly available data from Roboflow has been used for model training and refin
      .\venv\Scripts\activate
      ```
 
-3. Install the required dependencies:
+2. Install the required dependencies:
    ```bash
    pip install -r requirements.txt
    ```
-4. **Run the Application**: Start the Flask server by running:
+3. **Run the Application**: Start the Flask server by running:
    ```bash
    python app.py
    ```
@@ -89,5 +83,6 @@ Publicly available data from Roboflow has been used for model training and refin
 ## Conclusion
 
 This application provides a quick and effective way to ensure the freshness of products delivered to customers. By using YOLO for real-time object detection, it helps reduce errors in delivering rotten produce and improves customer satisfaction for QuickCommerce platforms.
+
 
 Feel free to contribute by expanding the dataset, refining the model, or adding new features to this application!
